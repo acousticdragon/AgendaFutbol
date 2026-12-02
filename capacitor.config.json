@@ -1,0 +1,10 @@
+{
+  "appId": "com.agenda.linksapp",
+  "appName": "Agenda Links",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
